@@ -1,0 +1,15 @@
+function loadContact() {
+    document.getElementById('content').innerHTML = `
+      <h2>Contact Form</h2>
+      <form id="contactForm" onsubmit="submitForm(event)">
+        <label>Name:</label><br>
+        <input type="text" id="name" placeholder="Your Name" required><br><br>
+        <label>Email:</label><br>
+        <input type="email" id="email" placeholder="Your Email" required><br><br>
+        <label>Message:</label><br>
+        <textarea id="message" rows="4" cols="50" placeholder="Your message" required></textarea><br><br>
+        <button type="submit">Send</button>
+      </form>
+      <div id="formResult"></div>
+    `;
+  }
